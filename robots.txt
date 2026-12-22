@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asadullaharian786-commits.github.io/dr-arian-academy/sitemap.xml
